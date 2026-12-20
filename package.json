@@ -1,0 +1,25 @@
+{
+  "name": "policy-assessment",
+  "version": "1.0.0",
+  "description": "Node.js assessment: CSV/XLSX upload with worker threads, policy search & aggregation, CPU monitor, scheduled messages",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/supervisor.js",
+    "dev": "nodemon --watch src src/supervisor.js",
+    "start:server": "node src/server.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "csv-parse": "^5.5.6",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "luxon": "^3.7.2",
+    "mongoose": "^8.5.1",
+    "multer": "^1.4.5-lts.1",
+    "node-schedule": "^2.1.2",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
